@@ -1,0 +1,7 @@
+venv/
+.ipynb_checkpoints/
+__pycache__/
+
+training/logs/
+
+training/saved_models/
